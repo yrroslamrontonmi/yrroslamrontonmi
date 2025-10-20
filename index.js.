@@ -1,0 +1,4 @@
+// index.js
+const { factorial } = require('./utils');
+
+console.log(factorial(5)); // 120

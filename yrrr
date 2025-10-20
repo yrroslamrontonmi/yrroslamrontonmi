@@ -1,0 +1,11 @@
+// index.js
+console.log("Добро пожаловать в простой калькулятор!");
+
+const a = 10;
+const b = 5;
+
+console.log(`Числа: ${a} и ${b}`);
+console.log(`Сложение: ${a} + ${b} = ${a + b}`);
+console.log(`Вычитание: ${a} - ${b} = ${a - b}`);
+console.log(`Умножение: ${a} * ${b} = ${a * b}`);
+console.log(`Деление: ${a} / ${b} = ${a / b}`);
